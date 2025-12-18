@@ -1,0 +1,6 @@
+When a problem comes along, you must zip it!
+1 3 6 10 15 21
+0 w 960
+66 2
+5 115
+3 6 5 1 2 4

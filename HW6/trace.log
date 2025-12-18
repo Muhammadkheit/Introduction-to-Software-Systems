@@ -1,0 +1,30 @@
+In file included from NIC_sim.hpp:8,
+                 from main.cpp:9:
+packets.hpp: In static member function ‘static std::string generic_packet::extract_between_delimiters(const string&, char, int, int)’:
+packets.hpp:126:29: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<long unsigned int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  126 |             if (start_index > positions.size()) return ""; // invalid
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+In file included from L2.h:8,
+                 from L2.cpp:4:
+packets.hpp: In static member function ‘static std::string generic_packet::extract_between_delimiters(const string&, char, int, int)’:
+packets.hpp:126:29: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<long unsigned int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  126 |             if (start_index > positions.size()) return ""; // invalid
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+In file included from L3.h:8,
+                 from L3.cpp:8:
+packets.hpp: In static member function ‘static std::string generic_packet::extract_between_delimiters(const string&, char, int, int)’:
+packets.hpp:126:29: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<long unsigned int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  126 |             if (start_index > positions.size()) return ""; // invalid
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+In file included from L4.h:8,
+                 from L4.cpp:3:
+packets.hpp: In static member function ‘static std::string generic_packet::extract_between_delimiters(const string&, char, int, int)’:
+packets.hpp:126:29: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<long unsigned int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  126 |             if (start_index > positions.size()) return ""; // invalid
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+In file included from NIC_sim.hpp:8,
+                 from NIC_sim.cpp:7:
+packets.hpp: In static member function ‘static std::string generic_packet::extract_between_delimiters(const string&, char, int, int)’:
+packets.hpp:126:29: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<long unsigned int>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  126 |             if (start_index > positions.size()) return ""; // invalid
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
